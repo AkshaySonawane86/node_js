@@ -1,0 +1,15 @@
+{
+  "name": "akshay",
+  "version": "1.0.0",
+  "description": "Its an amazing package",
+  "license": "ISC",
+  "author": "akshay",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
